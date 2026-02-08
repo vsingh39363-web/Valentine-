@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine 💗</title>
+
+<!-- Cute font -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Pacifico', cursive;
+}
+
+body{
+  height:100vh;
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+
+/* ---------- COMMON ---------- */
+.card{
+  background: rgba(255,255,255,0.85);
+  border-radius:25px;
+  padding:25px;
+  width:90%;
+  max-width:400px;
+  text-align:center;
+  box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+h1{
+  font-size:28px;
+  color:#ff4d6d;
+  margin-bottom:20px;
+}
+
+h2{
+  font-size:20px;
+  color:#ff6f91;
+  margin-bottom:15px;
+}
+
+button{
+  border:none;
+  border-radius:999px;
+  padding:12px 20px;
+  font-size:18px;
+  cursor:pointer;
+  transition:0.3s;
+  position:relative;
+}
+
+/* ---------- BUTTONS ---------- */
+#yesBtn{
+  background: linear-gradient(45deg,#ff4d6d,#ff85a2);
+  color:white;
+  box-shadow:0 0 15px rgba(255,77,109,0.7);
+}
+
+#noBtn{
+  background: linear-gradient(45deg,#6a11cb,#2575fc);
+  color:white;
+  margin-top:15px;
+}
+
+/* ---------- HEARTS ---------- */
+.heart{
+  position:fixed;
+  bottom:-20px;
+  font-size:22px;
+  animation: floatUp 5s linear forwards;
+}
+
+@keyframes floatUp{
+  to{
+    transform:translateY(-110vh);
+    opacity:0;
+  }
+}
+
+/* ---------- SECOND SCREEN ---------- */
+#secondScreen{
+  display:none;
+  height:100vh;
+  width:100vw;
+  background: linear-gradient(135deg,#ff758c,#ff7eb3);
+  align-items:center;
+  justify-content:center;
+}
+
+.gifts{
+  display:flex;
+  justify-content:space-around;
+  margin-top:20px;
+  font-size:40px;
+  cursor:pointer;
+}
+
+/* ---------- GIFT OVERLAY ---------- */
+.overlay{
+  position:fixed;
+  inset:0;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+.overlay .card{
+  max-height:80vh;
+  overflow-y:auto;
+}
+
+.back{
+  margin-top:20px;
+  background:#ff4d6d;
+  color:white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- FIRST SCREEN -->
+<div class="card" id="firstScreen">
+  <h1>Will You Be My Valentine.. Kritika ?👉🏻👈🏻</h1>
+
+  <button id="yesBtn">Yesss 😝😁</button><br><br>
+  <button id="noBtn">No 😅😂</button>
+</div>
+
+<!-- SECOND SCREEN -->
+<div id="secondScreen">
+  <div class="card">
+    <h1>I Wuv You Kaaushhtikawww 😭🩷</h1>
+    <h2>These aree for youuu 💓👇🏻</h2>
+
+    <div class="gifts">
+      <div onclick="openGift(1)">🎁</div>
+      <div onclick="openGift(2)">🎁</div>
+      <div onclick="openGift(3)">🎁</div>
+    </div>
+  </div>
+</div>
+
+<!-- GIFT 1 -->
+<div class="overlay" id="gift1" style="background:linear-gradient(135deg,#ff4d6d,#ffb3c6);">
+  <div class="card">
+    <p>
+Oi 😭 kritkaaa I luv you so.. so.. so.. muchhh. You're my
+FIRSTTT... and LASTTT... GirlFriend... 🤞🏻❤️  you really make me push 
+one step further... eveyrdayyyy 💗🤲🏻Youreee definitely a kuttiya 
+( I luv you this is the word for you don't hate me 😭🤲🏻 )
+ buttt you're MY Kuttiya 💋 and that what matters to me the most. 
+I dunno how your ex  treated you.. but I know for a fact he was a dog literal dog... Infact all 
+boys you dated are dogs.. ( sorry it may be disrespectfull tough... uhm who cares FUCK THEM 
+I mean disrespectful to you cuz you chose then so I'll stay white but yea 😌 ) 
+And finally one last thing...
+
+Meow😁
+    </p>
+    <button class="back" onclick="closeGift()">Back</button>
+  </div>
+</div>
+
+<!-- GIFT 2 -->
+<div class="overlay" id="gift2" style="background:linear-gradient(135deg,#000,#8b0000);">
+  <div class="card" style="color:black">
+    <p>
+We both are so close yet so far the rules and boundaries are finna tough twin 😭
+🤞🏻 not even gonna lie 😂😂 I'm also very sad that I couldn't really give much efforts or care
+ ( this all took me more than 5umm actually 10 hrs now btw trying to make everything as perfect as I can 
+but I'm still not satisfied by myself 🥹 but whtvr ) but I love you with all i have and thats why you matter 
+me the most ik these trends and web pages aren't big of a deal anyone who knows codes can built it in seconds
+ but for a person like me i still think I gave my best and its the best and most effort I've given...
+( uhm you're my first ever but yea.. gota make it dramatic beta chijji 😁
+    </p>
+    <button class="back" onclick="closeGift()">Back</button>
+  </div>
+</div>
+
+<!-- GIFT 3 -->
+<div class="overlay" id="gift3" style="background:linear-gradient(135deg,#bde0fe,#ffffff);">
+  <div class="card">
+    <p>
+Lastly I'll say , listen I'm not the best not the most handsome not the most caring and loving.. ,  but
+listen... I'll improve.. 🫣 you're my motivation and all 😭💋 I'm still sorry I couldn't get you any gifts 
+for now because I don't really want us to get in anyyy troubleeee , plus I'm not sure how many guys 
+have given what extent of efforts for you but I'll tell you one thing even with the least efforts in only 
+Able to give or shi ...  I'll winnn from them anyhow... somehow...  everyhow...always... and forever... And 
+remeber whenever I say ' all indians are my brothers and sisters ' you're the sole exception there was...
+ is... and will be. 😁😘
+Thanksss meri KitKat 😘🤲🏻💋
+    </p>
+    <button class="back" onclick="closeGift()">Back</button>
+  </div>
+</div>
+
+<script>
+/* YES BUTTON */
+const yesTexts=[
+"Yesss 😝😁",
+"Are You Suree !!?? 🥺🤙🏻",
+"AREE YESS BETAA CHIJIII 😭💗"
+];
+let yesCount=0;
+
+yesBtn.onclick=()=>{
+  yesCount++;
+  if(yesCount<3){
+    yesBtn.innerText=yesTexts[yesCount];
+  }else{
+    firstScreen.style.display="none";
+    secondScreen.style.display="flex";
+    startHearts(["💗","💓","🩷","❤️","♥️","💘","💝","💖","💕"]);
+  }
+};
+
+/* NO BUTTON */
+const noTexts=[
+"No 😅😂","NOO !! 🙂","I Said NOO !!! 😐","Kuttiya 🥺","KAUSHITIKAAA !!!",
+"Baby Nhii hoo 😭","Haramzadi 🥲👍🏻","Bhout marunga 😘",
+"Ab mai Ziqra se puchne jara 😭😭😭","Babyy hoo Naa pleazzeee 😁🩷🫰🏻"
+];
+let noCount=0;
+
+noBtn.onclick=()=>{
+  noBtn.innerText=noTexts[noCount%noTexts.length];
+  noCount++;
+
+  const x=Math.random()*(window.innerWidth-120);
+  const y=Math.random()*(window.innerHeight-60);
+  const size=14+Math.random()*10;
+
+  noBtn.style.position="fixed";
+  noBtn.style.left=x+"px";
+  noBtn.style.top=y+"px";
+  noBtn.style.fontSize=size+"px";
+};
+
+/* HEARTS */
+let heartInterval;
+function startHearts(arr){
+  heartInterval=setInterval(()=>{
+    const h=document.createElement("div");
+    h.className="heart";
+    h.innerText=arr[Math.floor(Math.random()*arr.length)];
+    h.style.left=Math.random()*100+"vw";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),5000);
+  },300);
+}
+
+function stopHearts(){
+  clearInterval(heartInterval);
+}
+
+/* GIFTS */
+function openGift(n){
+  stopHearts();
+  document.getElementById("gift"+n).style.display="flex";
+}
+
+function closeGift(){
+  document.querySelectorAll(".overlay").forEach(o=>o.style.display="none");
+  startHearts(["💗","💓","🩷","❤️","♥️","💘","💝","💖","💕"]);
+}
+</script>
+
+</body>
+</html>
